@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+nav {
+  display: flex;
+  gap: 100px;
+  margin-top: 30px;
+}
+nav a{
+    margin-left: 80px;
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+}
+nav img{
+    width: 150px;
+    margin-left: 30px;
+}
+section{
+    display: flex;
+    gap: 150px;
+    margin: 50px;
+}
+section span{
+    padding: 10px;
+    color: white;
+    border-radius: 30px;
+    border: 1px solid rgb(87, 19, 135);
+    background-color: rgba(149, 0, 255, 1);
+}
+.text{
+    text-align: center;
+    margin-top: 50px;
+}
+button{
+    padding: 15px;
+    font-weight: bold;
+    border-radius: 30px;
+    font-size: 20px;
+    border: 3px solid rgba(149, 0, 255, 1);
+    cursor: pointer;
+    margin-top: 10px;
+    color: rgba(149, 0, 255, 1);
+    background-color: white;
+}
+section img{
+    width: 400px;
+    margin-top: -130px;
+}
+section p{
+    margin-top: 20px;
+}
+
+.images{
+    display: flex;
+    gap: 90px;
+    margin-bottom: 50px;
+    margin-left: 100px;
+}
+.images img{
+    width: 40px;
+}
